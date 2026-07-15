@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Tic-Tac-Toe gegen die KI</title>
+<meta name="description" content="Tic-Tac-Toe gegen eine unbesiegbare Minimax-KI, mit wählbarem Schwierigkeitsgrad.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>❌</text></svg>">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="app">
+    <header class="app-header">
+      <h1>Tic-Tac-Toe <span class="vs">vs.</span> KI</h1>
+      <p class="subtitle">Schlag die Maschine — auf "Schwer" ist sie unbesiegbar.</p>
+    </header>
+
+    <section class="toolbar">
+      <div class="difficulty" role="tablist" aria-label="Schwierigkeit wählen">
+        <button class="diff-btn" data-level="easy">Leicht</button>
+        <button class="diff-btn" data-level="medium">Mittel</button>
+        <button class="diff-btn active" data-level="hard">Schwer</button>
+      </div>
+    </section>
+
+    <section class="scoreboard">
+      <div class="score">
+        <span class="score-label">Du (X)</span>
+        <span class="score-value" id="scorePlayer">0</span>
+      </div>
+      <div class="score">
+        <span class="score-label">Unentschieden</span>
+        <span class="score-value" id="scoreDraw">0</span>
+      </div>
+      <div class="score">
+        <span class="score-label">KI (O)</span>
+        <span class="score-value" id="scoreAi">0</span>
+      </div>
+    </section>
+
+    <p class="turn-status" id="turnStatus">Du bist dran</p>
+
+    <section class="board" id="board"></section>
+
+    <button class="btn-restart" id="restartBtn">Neue Runde</button>
+
+    <footer class="app-footer">
+      <a href="https://74faruk.github.io" target="_blank" rel="noopener">← Zurück zum Portfolio</a>
+    </footer>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
